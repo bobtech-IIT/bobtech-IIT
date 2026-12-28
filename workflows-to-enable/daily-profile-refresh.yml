@@ -1,0 +1,49 @@
+name: Daily Profile Refresh (Safe PR Mode)
+
+on:
+  schedule:
+    # Runs daily at 02:00 UTC (07:30 AM IST)
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  refresh-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Refresh profile telemetry and latest activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: bobtech-IIT
+        run: node scripts/refresh-profile.mjs
+
+      - name: Open or update Pull Request (Safe PR Mode)
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: "chore(profile): refresh latest activity and repository metrics"
+          branch: automation/daily-profile-refresh
+          delete-branch: true
+          title: "chore(profile): daily activity & telemetry refresh"
+          body: |
+            Automated daily refresh of `README.md` for **bobtech-IIT**.
+
+            - Updates active public repository count, star count, and primary stack summary
+            - Refreshes the top 5 most recently pushed public repositories
+            - Leaves all curated portfolio sections untouched
+
+            **Safe PR Mode:** Review the diff and merge when ready.
+          labels: |
+            automation
+            profile-refresh
