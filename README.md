@@ -21,7 +21,7 @@
 I design and ship **production AI systems, predictive analytics pipelines, and deterministic GTM engines** for industrial, renewables, retail, and enterprise operations. Backed by **20+ years across enterprise distribution, operations, and commercial strategy**, my work focuses on bridging deep domain reality with **local-first, privacy-preserving, zero-hallucination software architecture**.
 
 <!-- STATS:START -->
-> **Snapshot (auto-refreshed daily):** `22` public repositories · `27` stars · Primary stacks: `TypeScript`, `Python`, `JavaScript`, `HTML/PWA` · Updated `2026-12-28`
+> **Snapshot:** `22` public repositories · `27` stars · Primary stacks: `TypeScript`, `Python`, `JavaScript`, `HTML/PWA` · Updated `2026-12-28`
 <!-- STATS:END -->
 
 ---
