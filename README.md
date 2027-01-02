@@ -21,7 +21,7 @@
 I design and ship **production AI systems, predictive analytics pipelines, and deterministic GTM engines** for industrial, renewables, retail, and enterprise operations. Backed by **20+ years across enterprise distribution, operations, and commercial strategy**, my work focuses on bridging deep domain reality with **local-first, privacy-preserving, zero-hallucination software architecture**.
 
 <!-- STATS:START -->
-> **Snapshot:** `22` public repositories · `27` stars · Primary stacks: `TypeScript`, `Python`, `JavaScript`, `HTML/PWA` · Updated `2026-12-28`
+> **Snapshot (auto-refreshed daily):** `21` active public repositories · `34` stars · Primary stacks: `TypeScript`, `HTML`, `Python`, `JavaScript` · Updated `2027-01-02`
 <!-- STATS:END -->
 
 ---
@@ -67,15 +67,13 @@ Domains        Industrial & Renewables (SCADA) · B2B Procurement & Revenue Ops 
 ### Recent Engineering Activity
 
 <!-- LATEST-ACTIVITY:START -->
-_Automatically refreshed every day via GitHub Actions (Safe PR Mode)._
-
 | Repository | Last Updated | Primary Stack | Summary |
 | :--- | :--- | :--- | :--- |
-| [**`dreamjobagent`**](https://github.com/bobtech-IIT/dreamjobagent) | `2026-12-27` | `TypeScript` | Local-First BYOK Career & Referral Workflow Automation Web App |
-| [**`readerocr`**](https://github.com/bobtech-IIT/readerocr) | `2026-12-21` | `HTML` | Edge-Optimized, GDPR-Compliant Cognitive Candidate Pipeline Engine |
-| [**`buildwithbabu`**](https://github.com/bobtech-IIT/buildwithbabu) | `2026-12-21` | `HTML` | Build With Babu — AI Search, Technical SEO, Blog & Free Audit Vault |
-| [**`swaad-oil-free`**](https://github.com/bobtech-IIT/swaad-oil-free) | `2026-12-14` | `TypeScript` | Trilingual Oil-Free Culinary Studio with BYOK AI Chef & Meal Planner |
-| [**`revenuepilot-ai`**](https://github.com/bobtech-IIT/revenuepilot-ai) | `2026-11-29` | `HTML` | Zero-Hallucination Enterprise Sales Productivity & RFP Suite |
+| [**`bobtech-IIT.github.io`**](https://github.com/bobtech-IIT/bobtech-IIT.github.io) | `2026-12-31` | `HTML` | Build With Babu — AI Search, Technical SEO & Free Audit Vault |
+| [**`buildwithbabu`**](https://github.com/bobtech-IIT/buildwithbabu) | `2026-12-31` | `HTML` | Build With Babu — AI Search, Technical SEO, Blog & Free Audit Vault |
+| [**`dreamjobagent`**](https://github.com/bobtech-IIT/dreamjobagent) | `2026-12-27` | `TypeScript` | Local-first, BYOK career and referral workflow automation platform with zero server-side ke… |
+| [**`readerocr`**](https://github.com/bobtech-IIT/readerocr) | `2026-12-21` | `HTML` | Edge-optimized, GDPR-compliant cognitive candidate pipeline for zero-infra resume parsing &… |
+| [**`swaad-oil-free`**](https://github.com/bobtech-IIT/swaad-oil-free) | `2026-12-14` | `TypeScript` | Trilingual (EN/HI/BN) oil-free culinary studio with BYOK AI Chef, 7-day meal planner, and v… |
 <!-- LATEST-ACTIVITY:END -->
 
 ---
